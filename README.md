@@ -11,6 +11,8 @@ Small helpers for a shop back office: pricing, stock levels and a tiny user look
 
 ## Run the tests
 
+Python 3.9 or newer is required.
+
 ```
 pip install -r requirements.txt
 pytest
